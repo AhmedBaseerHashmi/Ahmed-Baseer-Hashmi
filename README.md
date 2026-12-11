@@ -33,6 +33,6 @@ I'm a BS Artificial Intelligence student interested in programming, technology, 
 - Learn new technologies step by step.
 - Build more practical software projects.
 
----
+---M
 
-*Always learning, always improving!* 🚀
+*Always

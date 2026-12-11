@@ -1,14 +1,14 @@
-# Hi there! 👋
+# Hi there!
 
 I'm a BS Artificial Intelligence student interested in programming, technology, and problem-solving.
 
-## 👨‍💻 About Me
+## About Me
 
-- 🎓 Currently pursuing a Bachelor's degree in Artificial Intelligence.
-- 💻 Learning and practicing C++ programming.
-- 🗄️ Exploring database design using MySQL Workbench.
-- 🧠 Improving my logical thinking and problem-solving skills.
-- 🚀 Interested in building practical projects and learning new technologies.
+-  Currently pursuing a Bachelor's degree in Artificial Intelligence.
+-  Learning and practicing C++ programming.
+-  Exploring database design using MySQL Workbench.
+-  Improving my logical thinking and problem-solving skills.
+-  Interested in building practical projects and learning new technologies.
 
 ##  Skills & Tools
 

@@ -27,12 +27,8 @@ I'm a BS Artificial Intelligence student interested in programming, technology, 
 - SQL and Database Management
 
 ##  My Goals
-
 - Strengthen my programming fundamentals.
 - Improve my problem-solving abilities.
 - Learn new technologies step by step.
 - Build more practical software projects.
 
----M
-
-*Always
